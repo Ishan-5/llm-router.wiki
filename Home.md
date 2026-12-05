@@ -66,12 +66,15 @@ npm run build
 cd cli
 npm ci
 npm test
-Windows users can use ..\venv\Scripts\python.exe instead of python.
+```
 
-Rules to remember
+Windows users can use `..\venv\Scripts\python.exe` instead of `python`.
+
+## Rules to remember
+
 - Never commit or paste secrets.
 - Budget exhaustion downgrades to the cheap tier; it never hard-stops a request.
-- Keep the policy names emma, lisa and kate.
+- Keep the policy names `emma`, `lisa` and `kate`.
 - One feature at a time. Report before pushing.
 
 
